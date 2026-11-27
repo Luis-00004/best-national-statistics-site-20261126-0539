@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nusantara Data — Indonesia in Numbers</title>
+<meta name="description" content="An independent, offline-ready explorer of Indonesia's national statistics: population, economy, regions, health and education, with figures sourced from Statistics Indonesia (BPS).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/home">
+      <span class="brand-mark" aria-hidden="true">◈</span>
+      <span class="brand-text">
+        <span class="brand-name">Nusantara Data</span>
+        <span class="brand-tag">Indonesia in numbers</span>
+      </span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Sections">
+      <a href="#/home" data-nav="home">Overview</a>
+      <a href="#/population" data-nav="population">Population</a>
+      <a href="#/economy" data-nav="economy">Economy</a>
+      <a href="#/regions" data-nav="regions">Regions</a>
+      <a href="#/wellbeing" data-nav="wellbeing">Health &amp; Education</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" aria-live="polite">
+  <noscript><p class="notice">This site needs JavaScript to draw its charts and tables.</p></noscript>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Nusantara Data</strong> is an independent statistics explorer. It is not affiliated with
+    Statistics Indonesia (BPS) or any government body. Every figure on this site names its source and year;
+    the main sources are BPS (Statistics Indonesia), the World Bank World Development Indicators, and the
+    United Nations Population Division.</p>
+    <p class="footer-note">All data is bundled with the site — it works fully offline. Last compiled November 2026.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
